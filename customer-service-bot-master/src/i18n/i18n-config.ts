@@ -32,6 +32,7 @@ const loadLangResources = (lang: string) => ({
         workflow: require(`./${lang}/workflow`).default,
         // runLog: require(`./${lang}/run-log`).default,
         accountSettings: require(`./${lang}/account-settings`).default,
+        callCenter: require(`./${lang}/call-center`).default,
     },
 });
 

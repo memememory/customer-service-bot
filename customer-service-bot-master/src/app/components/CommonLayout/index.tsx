@@ -5,6 +5,7 @@ import { useTranslation } from 'next-i18next';
 import { usePathname } from 'next/navigation';
 import { AiFillRobot } from 'react-icons/ai';
 import { IoMdBookmarks } from 'react-icons/io';
+import { MdOutlinePhone } from 'react-icons/md';
 import Image from 'next/image';
 
 // import Header from '@/app/components/Header';
@@ -49,6 +50,12 @@ export const LayoutContextProvider = ({ children }: { children: ReactNode }) => 
             pathname: 'datasets',
             icon: <IoMdBookmarks className="size-5" />,
             title: t('common.menus.datasets'),
+        },
+        {
+            key: 'call-center',
+            pathname: 'call-center/strategy',
+            icon: <MdOutlinePhone className="size-5" />,
+            title: t('callCenter.menu.callCenter'),
         },
     ];
 

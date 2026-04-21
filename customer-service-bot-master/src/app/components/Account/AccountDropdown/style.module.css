@@ -1,0 +1,16 @@
+.dropdownTrigger {
+    @apply flex items-center justify-center w-10 h-10 mx-auto mb-5 rounded-md overflow-hidden hover:bg-primary-50 transition-all duration-300 ease-out cursor-pointer;
+}
+
+.dropdownContent {
+    width: 248px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 6px 16px 0px rgba(0, 0, 0, 0.08), 0px 9px 28px 8px rgba(0, 0, 0, 0.05);
+    z-index: 9999;
+}
+
+.dropdownMenu {
+    @apply flex items-center min-h-[36px] p-2 rounded-md hover:bg-gray-50 transition-colors duration-300 ease-out cursor-pointer;
+}

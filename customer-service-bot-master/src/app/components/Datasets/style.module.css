@@ -1,0 +1,65 @@
+.stepContent {
+  width: 600px;
+  padding-top: 12px;
+  margin-bottom: 24px;
+}
+
+.stepContentHeader {
+  @apply mb-4 text-base not-italic font-semibold leading-6 text-gray-850;
+}
+
+.stepContentSection {
+  margin-bottom: 24px;
+}
+
+.stepContentSectionTitle {
+  @apply mb-2 text-sm not-italic font-medium text-gray-850;
+}
+
+.stepContentSectionBox {
+}
+
+.stepAction {
+  @apply flex gap-4 mt-9 mb-6;
+}
+
+.stepActionBtn {
+  padding: 0 36px !important;
+}
+
+.dataSourceItem {
+  @apply flex items-center justify-between px-4 py-2 border rounded cursor-pointer bg-white transition-all duration-200;
+}
+
+.dataSourceItem:hover {
+  @apply bg-sky-150 border-primary-600;
+  box-shadow: 0px 10px 12px -4px rgba(16, 24, 40, 0.08),
+    0px 4px 6px -2px rgba(16, 24, 40, 0.03);
+}
+
+.dataSourceItem.active {
+  @apply bg-sky-150 border-primary-600;
+}
+
+.dataSourceItemIcon {
+  @apply flex items-center justify-center w-[30px] h-[30px] border rounded;
+}
+
+.dataSourceItem:hover .dataSourceItemIcon {
+  @apply border-primary-600;
+}
+
+.dataSourceItem.active .dataSourceItemIcon {
+  @apply border-primary-600;
+}
+
+.stepFooter {
+}
+
+.fragmentPreviewModal {
+  border: 1px solid var(--color-border-gray);
+}
+
+.previewModalTitle {
+  text-align: left;
+}

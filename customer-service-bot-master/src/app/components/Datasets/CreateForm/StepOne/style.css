@@ -1,0 +1,7 @@
+.create-dataset-modal .arco-modal-header {
+    height: auto;
+}
+
+.create-dataset-modal .arco-modal-header .arco-modal-title {
+    text-align: left;
+}

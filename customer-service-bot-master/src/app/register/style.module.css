@@ -1,0 +1,37 @@
+.registerContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+}
+
+.registerFormWrapper {
+    width: 480px;
+    padding: 48px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.registerFormWrapper .registerFormTitle {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-align: center;
+    line-height: 36px;
+    margin-bottom: 24px;
+}
+
+.registerFormWrapper .registerFormErrorMsg {
+    height: 32px;
+    line-height: 32px;
+    color: #ff4d4f;
+}
+
+.registerFormWrapper .registerFormPasswordActions {
+    display: flex;
+    justify-content: space-between;
+}

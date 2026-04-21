@@ -1,0 +1,38 @@
+.fileUploadWrapper {}
+
+.fileUploader {
+    padding: 8px 16px;
+    text-align: center;
+    border: 1px dashed var(--color-border-gray);
+    @apply rounded bg-gray-75
+}
+
+.fileUploadText {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4E5969;
+}
+
+.fileBrowse {
+    color: var(--color-primary-secondary);
+    cursor: pointer;
+}
+
+.fileSupportTip {
+    font-size: 12px;
+    line-height: 24px;
+    color: #4E5969;
+}
+
+.fileItem {
+    padding: 8px 16px;
+    border-radius: var(--border-rounded);
+    border: 1px solid var(--color-border-gray);
+    cursor: pointer;
+}
+
+.fileActionIcon {
+    @apply w-4 h-4 cursor-pointer
+}

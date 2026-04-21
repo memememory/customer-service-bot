@@ -1,0 +1,91 @@
+.menu {
+    width: 100%;
+}
+
+.menu-collapsed {
+    width: 50px;
+}
+
+.menu-item {
+    position: relative;
+    padding: 12px 20px;
+    color: var(--color-text-secondary);
+    border-radius: 8px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    background: var(--color-components-menu-hover);
+}
+
+.menu-item-selected {
+    color: var(--color-text-primary);
+    background: var(--color-components-menu-selected);
+}
+
+/* .menu-item-selected::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #1890ff;
+} */
+
+.menu-item-disabled {
+    color: #bfbfbf;
+    cursor: not-allowed;
+}
+
+.menu-submenu-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    /* height: 40px; */
+    cursor: pointer;
+}
+
+.menu-submenu-title-content {
+    flex: 1;
+}
+
+
+.menu-submenu-arrow {
+    margin-left: 8px;
+    transition: transform 0.3s;
+}
+
+.menu-submenu-arrow-open {
+    transform: rotate(90deg);
+}
+
+.menu-submenu-content {
+    display: none;
+}
+
+.menu-submenu-content-open {
+    display: block;
+}
+
+.menu-collapsed .menu-submenu-title {
+    padding: 0 12px;
+}
+
+.menu-collapsed .menu-submenu-content {
+    display: none;
+}
+
+.menu-collapsed .menu-submenu-arrow {
+    margin-left: 0;
+}
+
+.menu-collapsed .menu-submenu-arrow-open {
+    transform: rotate(0deg);
+}
+
+.menu-collapsed .menu-submenu-content {
+    display: none;
+}

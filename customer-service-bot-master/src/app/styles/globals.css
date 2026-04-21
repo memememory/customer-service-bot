@@ -1,0 +1,180 @@
+@import url("./global-scrollbar.css"); 
+
+@import "../../themes/light.css";
+@import "../../themes/dark.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  @font-face {
+    font-family: 'SourceHanSansCN-Regular';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    /* src: url('../../fonts/Roboto-Regular.woff2') format('woff2'); */
+    src: url('./SourceHanSansCN-Regular.otf') format('woff2');
+  }
+}
+
+
+:root {
+  --border-rounded: 4px;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  color: var(--color-text-primary);
+  /* background: var(--color-background); */
+  background-color: #ECF3FF;
+  font-family: 'SourceHanSansCN-Regular', sans-serif;
+}
+
+body,
+html {
+  max-width: 100vw;
+  overflow: hidden;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.dropdown-item {
+  text-align: center;
+}
+
+.system-xs-medium {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.system-2xs-medium-uppercase {
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  line-height: 12px;
+}
+
+/* reset arco design css */
+:root:root {
+  /* --gray-2: #f2f3f5; */
+}
+
+.arco-form-item-symbol {
+  display: inline-block;
+}
+.arco-form-layout-vertical > .arco-form-label-item > label {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+.arco-input-inner-wrapper {
+  /* border-radius: var(--border-rounded) !important; */
+  background-color: var(--color-components-input-bg) !important;
+}
+
+.arco-input-inner-wrapper:hover {
+  background-color: var(--color-components-input-bg-hover) !important;
+}
+
+.arco-input-inner-wrapper:focus-within {
+  background-color: var(--color-white) !important;
+}
+
+.arco-select-view-value {
+  color: var(--color-text-primary)
+}
+.arco-select-popup .arco-select-option{
+  color: var(--color-text-primary)
+}
+
+.arco-checkbox {
+  /* padding-left: 0 !important; */
+}
+
+.fragment-preview-modal .arco-modal-header {
+  height: 40px;
+  padding: 10px 16px;
+}
+
+.fragment-preview-modal .arco-modal-header .arco-modal-title {
+  text-align: left;
+}
+
+.arco-modal.fragment-preview-modal .arco-modal-close-icon {
+  top: 14px;
+  right: 16px;
+}
+.arco-modal-simple {
+  padding: 24px 32px 32px 32px;
+  border-radius: 14px;
+  
+}
+.arco-modal-simple .arco-modal-header{ 
+  /* margin-bottom: 16px; */
+} 
+.arco-modal-simple .arco-modal-footer {
+  margin-top: 24px;
+}
+.arco-modal-title .arco-icon-exclamation-circle-fill  {
+  /* color: var(--color-primary); */
+}
+
+
+.arco-btn-size-default {
+  padding: 0 12px !important;
+  /* border-radius: var(--border-rounded) !important; */
+  border-radius: 8px;
+}
+
+.fragment-preview-modal .arco-modal-content {
+  padding: 16px;
+}
+
+
+
+.common-arco-modal .arco-modal-header .arco-modal-title {
+  text-align: left;
+}
+.arco-modal-header .arco-modal-title {
+  color: var(--color-text-primary)
+}
+.parameterRule .arco-input-group .arco-input-inner-wrapper {
+  border-radius: 10px !important;
+  -webkit-border-radius: 10px !important;
+  -moz-border-radius: 10px !important;
+  -ms-border-radius: 10px !important;
+  -o-border-radius: 10px !important;
+}
+
+/* // 解决table中header被覆盖的样式bug */
+.arco-table-content-scroll .arco-table-header {
+  height: 56px;
+}
+/* 表单输入框圆角 */
+.arco-form-item-control-children .arco-input-group-wrapper .arco-input-inner-wrapper {
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+.arco-form-item-control-children .arco-textarea-wrapper .arco-textarea {
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+.arco-dropdown-menu {
+  max-height: 400px !important;
+}
+
+

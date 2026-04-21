@@ -1,0 +1,68 @@
+.aicreat {
+    display: flex;
+    padding: 3px 6px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    background: linear-gradient(137deg, rgba(36, 99, 235, 0.10) 1.85%, rgba(150, 235, 245, 0.10) 98.15%);
+
+}
+.aicreattext {
+    background: var(--Gradient01, linear-gradient(137deg, #2463EB 1.85%, #96EBF5 98.15%));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 8px;
+    line-height: 22px;
+}
+.ttsTableRow .arco-table-td{
+    /* border-bottom: none; */
+    padding: 8px 16px ;
+    color: #4E5969;
+    border-bottom: 1px solid var(--, rgba(0, 0, 0, 0.06)) !important;
+}
+.ttsTableRow .arco-table-tr:hover{
+    background: #F0F5FF !important;
+}
+.ttsTableRow .arco-table-th{
+    background: rgba(247, 248, 250, 0.70); 
+    color: #93A3BC; 
+    font-weight: 500;
+    border-bottom: none !important;
+}
+.ttsActive .arco-table-td{
+    background: #F0F5FF;
+}
+.tableSelect  .arco-select-view {
+    border-radius: 8px !important;
+}
+.advanced {
+    border-radius: 6px;
+    background: linear-gradient(311deg, rgba(35, 177, 238, 0.15) 7.49%, rgba(37, 99, 235, 0.15) 89.29%);
+}
+.promptAi {
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+    background: linear-gradient(137deg, rgba(36, 99, 235, 0.15) 1.85%, rgba(150, 235, 245, 0.15) 98.15%);
+   
+}
+.promptAiText {
+    background: var(--Gradient01, linear-gradient(137deg, #2463EB 1.85%, #96EBF5 98.15%));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.editName:hover .editName-icon{
+    opacity: 1;
+}
+.agentBg {
+    width: 68px;
+    height: 68px;
+    overflow: hidden;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(../../../../assets/images/agentBg.png) lightgray 50% / cover no-repeat;
+}

@@ -1,0 +1,40 @@
+/* 全局滚动条样式 - 排除 Arco Design 组件 */
+html:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar,
+body:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar,
+div:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar {
+  width: 6px; /* 只设置宽度，确保只影响垂直滚动条 */
+}
+
+/* 垂直滚动条轨道 */
+html:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-track:vertical,
+body:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-track:vertical,
+div:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-track:vertical {
+  background: transparent;
+  border-radius: 4px;
+
+}
+
+/* 垂直滚动条滑块 */
+html:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-thumb:vertical,
+body:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-thumb:vertical,
+div:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-thumb:vertical {
+  background: #C9CDD4;
+  border-radius: 4px;
+  visibility: hidden;
+}
+
+/* 鼠标悬停时显示垂直滚动条 */
+html:not([class^="arco-"]):not([class*=" arco-"]):hover::-webkit-scrollbar-thumb:vertical,
+body:not([class^="arco-"]):not([class*=" arco-"]):hover::-webkit-scrollbar-thumb:vertical,
+div:not([class^="arco-"]):not([class*=" arco-"]):hover::-webkit-scrollbar-thumb:vertical {
+  visibility: visible;
+}
+
+/* 隐藏所有滚动条箭头按钮 */
+:not([class^="arco-"]):not([class*=" arco-"])::-webkit-scrollbar-button:vertical {
+  display: block;
+  width: 2px;
+  height: 7px;
+
+
+}

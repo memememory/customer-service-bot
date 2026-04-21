@@ -1,0 +1,29 @@
+.metaMain {
+  width: 360px;
+  padding: 16px 24px 24px;
+  @apply shrink-0;
+}
+
+.metaTitle {
+  @apply text-sm font-medium text-neutral-850 leading-5;
+}
+
+.metaDesc {
+  @apply text-xs font-normal text-gray-550 leading-5 mt-1;
+}
+
+.metaFieldBox {
+  @apply pt-2 mt-2 space-y-2 border-t border-gray-150;
+}
+
+.fieldInfo {
+  @apply flex justify-between items-center;
+}
+
+.fieldLabel {
+  @apply w-2/6 mr-2 text-xs font-normal text-gray-550 leading-6;
+}
+
+.fieldValue {
+  @apply grow text-xs font-normal text-neutral-850 leading-6 truncate;
+}

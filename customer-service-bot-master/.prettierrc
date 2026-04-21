@@ -1,0 +1,14 @@
+{
+    "semi": true,
+    "eslintIntegration": true,
+    "singleQuote": true,
+    "jsxSingleQuote": false,
+    "useTabs": false,
+    "tabWidth": 4,
+    "printWidth": 150,
+    "jsxBracketSameLine": false,
+    "bracketSpacing": true,
+    "trailingComma": "es5",
+    "htmlWhitespaceSensitivity": "ignore",
+    "parser": "typescript"
+}

@@ -1,0 +1,107 @@
+/* Simple clean background with subtle gradient */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    position: relative;
+}
+
+/* Main content wrapper */
+.login-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    z-index: 1;
+}
+
+/* Brand section */
+.login-brand {
+    text-align: center;
+}
+
+.brand-title {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+}
+
+.brand-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    letter-spacing: 0.01em;
+}
+
+/* Simple login card */
+.login-card {
+    width: 480px;
+    min-height: 480px;
+    padding: 48px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo wrapper */
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.logo-image {
+    opacity: 0.9;
+}
+
+/* Form wrapper */
+.login-form-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-form-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1a1a1a;
+    text-align: center;
+    line-height: 32px;
+    margin-bottom: 8px;
+}
+
+.login-form-sub-title {
+    font-size: 14px;
+    line-height: 20px;
+    color: #666;
+    text-align: center;
+}
+
+.login-form-error-msg {
+    min-height: 28px;
+    line-height: 28px;
+    color: #ff4d4f;
+    background: #fff2f0;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #ffccc7;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.login-form-password-actions {
+    display: flex;
+    justify-content: space-between;
+}

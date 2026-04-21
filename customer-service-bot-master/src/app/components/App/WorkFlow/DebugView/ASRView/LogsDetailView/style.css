@@ -1,0 +1,68 @@
+
+
+.content-bg-tts {
+    background-color: #F0F5FF !important;
+    color: #252525 !important;
+    /* box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.05); */
+}
+
+.content-bg-asr {
+    background-color: #F7F8FA !important;
+    color: #252525 !important;
+    /* box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.05); */
+}
+.content-bg-sys {
+    background-color: #FFF !important;
+}
+
+
+.progress-container {
+    position: relative;
+    width: 100%;
+    height: 16px;
+    line-height: 6px;
+}
+.progress-container .arco-slider-road:before{ 
+    height: 8px !important;
+    top: 30% ;
+    border-radius: 8px;
+}
+.progress-container .arco-slider-bar{ 
+    height: 8px;
+    top: 30%;
+    border-radius: 8px;
+ }
+
+ .progress-container .arco-slider-button{
+    top: -17%
+ }
+
+.progress-time {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    position: absolute;
+    left: 0;
+    bottom: -23px;
+}
+.ft-btn-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.download-btn {
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    position: absolute;
+    right: 10px;
+    bottom: -23px;
+}
+
+.inner-div{
+    min-width: 10px;
+    word-break: break-all;
+    cursor: pointer;
+}

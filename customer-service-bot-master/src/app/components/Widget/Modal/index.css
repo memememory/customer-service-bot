@@ -1,0 +1,11 @@
+.modal-dialog {
+  @apply relative z-[1000];
+}
+
+.modal-dialog-panel {
+  @apply relative p-6 rounded-2xl bg-white text-left align-middle shadow-xl transform transition-all;
+}
+
+.modal-dialog-footer {
+  @apply flex items-center justify-end gap-x-4;
+}

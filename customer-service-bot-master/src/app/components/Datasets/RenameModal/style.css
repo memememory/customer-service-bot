@@ -1,0 +1,7 @@
+.rename-modal .arco-modal-header {
+    height: auto;
+}
+
+.rename-modal .arco-modal-header .arco-modal-title {
+    text-align: left;
+}

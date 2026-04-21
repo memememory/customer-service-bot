@@ -1,0 +1,38 @@
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background: #fff;
+}
+
+.login-form-wrapper {
+    width: 320px;
+}
+
+.login-form-wrapper .login-form-title {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--color-text-1);
+    text-align: center;
+    line-height: 32px;
+}
+
+.login-form-wrapper .login-form-sub-title {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--color-text-3);
+}
+
+
+.login-form-wrapper .login-form-error-msg {
+    height: 32px;
+    line-height: 32px;
+    color: rgb(var(--red-6));
+}
+
+.login-form-wrapper .login-form-password-actions {
+    display: flex;
+    justify-content: space-between;
+}

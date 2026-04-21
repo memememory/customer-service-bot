@@ -1,0 +1,11 @@
+.create-app-modal .arco-modal-header {
+    height: auto;
+}
+
+.create-app-modal .arco-modal-header .arco-modal-title {
+    text-align: left;
+}
+
+.create-app-modal .arco-modal-content {
+    padding-top: 16px;
+}

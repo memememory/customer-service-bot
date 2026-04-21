@@ -1,0 +1,39 @@
+.tabs {
+    line-height: 22px;
+    position: relative;
+    padding: 5px 0;
+    cursor: pointer;
+}
+.tabsActive::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    right: 0;
+    bottom: 0;
+height: 2px;
+border-radius: 1px 1px 0px 0px;
+background: var(--Black, #252525);
+}
+
+.maxInput .arco-input-group .arco-input-inner-wrapper {
+    background-color: #E9F0FF !important;
+    border-radius: 8px;
+    text-align: center;
+    border: none;
+    width: auto;
+    min-width: 40px;
+    max-width: 40px;
+}
+.maxInput   {
+    width: auto;
+    text-align: center;
+    border: none;
+}
+.maxInput  .arco-input-inner-wrapper .arco-input {
+    color: #2563EB !important;
+}
+
+  
+ 
+  
+ 

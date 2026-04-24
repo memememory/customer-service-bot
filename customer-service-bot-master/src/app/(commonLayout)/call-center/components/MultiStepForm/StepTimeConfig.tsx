@@ -21,7 +21,7 @@ interface StepTimeConfigProps {
 }
 
 const RETRY_INTERVAL_OPTIONS = [
-    { value: '', labelKey: 'callCenter.form.none' },
+    { value: 'none', labelKey: 'callCenter.form.none' },
     { value: '15minutes', labelKey: 'callCenter.form.15min' },
     { value: '30minutes', labelKey: 'callCenter.form.30min' },
     { value: '1hour', labelKey: 'callCenter.form.1hour' },
@@ -32,6 +32,7 @@ const RETRY_INTERVAL_OPTIONS = [
 const StepTimeConfig = ({ form }: StepTimeConfigProps) => {
     const { t } = useTranslation();
     const retryStrategy = Form.useWatch('retry_strategy', form);
+    console.log('[StepTimeConfig] retryStrategy:', retryStrategy);
 
     return (
         <Form form={form} layout="vertical">

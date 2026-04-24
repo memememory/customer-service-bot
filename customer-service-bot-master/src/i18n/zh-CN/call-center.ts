@@ -4,7 +4,7 @@ const translation = {
         task: '任务列表',
     },
     menu: {
-        callCenter: '呼叫中心',
+        callCenter: '呼叫',
     },
     strategy: {
         title: '策略列表',

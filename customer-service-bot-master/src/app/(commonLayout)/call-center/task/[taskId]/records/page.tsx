@@ -318,13 +318,22 @@ const CallRecordsPage = () => {
                     onChange={setFilterCalled}
                     allowClear
                 >
-                    <Select.Option value="yes">是</Select.Option>
-                    <Select.Option value="no">否</Select.Option>
+                    <Select.Option value="true">是</Select.Option>
+                    <Select.Option value="false">否</Select.Option>
                 </Select>
                 <DatePicker.RangePicker
                     placeholder={[t('callCenter.callRecord.filterCallTime'), '']}
                     style={{ width: 260 }}
-                    onChange={(_, dateString) => setFilterCallTime(dateString as unknown as string[])}
+                    onChange={(dates) => {
+                        if (dates && dates.length === 2) {
+                            setFilterCallTime([
+                                dates[0] ? (typeof dates[0] === 'string' ? dates[0] : (dates[0] as any).format('YYYY-MM-DD')) + ' 00:00:00' : '',
+                                dates[1] ? (typeof dates[1] === 'string' ? dates[1] : (dates[1] as any).format('YYYY-MM-DD')) + ' 23:59:59' : '',
+                            ]);
+                        } else {
+                            setFilterCallTime([]);
+                        }
+                    }}
                 />
                 <Select
                     placeholder={t('callCenter.callRecord.filterStatus')}

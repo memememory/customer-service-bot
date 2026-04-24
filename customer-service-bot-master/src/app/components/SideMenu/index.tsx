@@ -25,6 +25,7 @@ const SideMenu: FC<SideMenuProps> = ({ className, selectedKeys, menuItems, onCli
             <div className={classNames('layout-side-menu-list', 'flex flex-col gap-2')}>
                 {menuItems.map((option) => (
                     <Link
+                        key={option.key}
                         className={classNames(
                             'flex items-center justify-center px-2 py-2 rounded-md hover:bg-primary-100 hover:shadow-xs transition-all duration-200 ease-in-out',
                             selectedKeys.includes(option.key) && 'bg-white shadow-xs text-primary-600 cursor-pointer'
@@ -33,7 +34,6 @@ const SideMenu: FC<SideMenuProps> = ({ className, selectedKeys, menuItems, onCli
                         title={option.title}
                     >
                         <div
-                            key={option.key}
                             onClick={() => onClickMenuItem(option.pathname)}
                             className="flex items-center justify-center gap-1.5 w-full text-xs"
                         >

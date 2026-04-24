@@ -57,7 +57,7 @@ const StepBasicInfo = ({
         setUploading(true);
         try {
             const formData = new FormData();
-            formData.append('file', file);
+            formData.append('task_list_file', file);
             const res = await uploadTaskList(formData);
             form.setFieldsValue({
                 task_list_bucket: res.task_list_bucket,

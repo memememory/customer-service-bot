@@ -4,7 +4,7 @@ const translation = {
         task: 'Tugas',
     },
     menu: {
-        callCenter: 'Pusat Panggilan',
+        callCenter: 'Panggilan',
     },
     strategy: {
         title: 'Senarai Strategi',

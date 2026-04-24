@@ -74,15 +74,10 @@ const StrategyListPage = () => {
         setFormVisible(true);
     };
 
-    const handleEdit = async (record: CallTaskInfo) => {
-        try {
-            const detail = await getCallTaskDetail({ id: record.id });
-            setFormMode('edit');
-            setEditData(detail);
-            setFormVisible(true);
-        } catch {
-            Message.error(t('callCenter.common.error'));
-        }
+    const handleEdit = (record: CallTaskInfo) => {
+        setFormMode('edit');
+        setEditData({ id: record.id } as Partial<CallTaskInfo>);
+        setFormVisible(true);
     };
 
     const handleDelete = (record: CallTaskInfo) => {
@@ -173,9 +168,9 @@ const StrategyListPage = () => {
                     style={{ width: 300 }}
                     onSearch={handleSearch}
                     onChange={(value) => {
+                        setSearchKeyword(value);
                         if (!value) {
                             setSearchResults(null);
-                            setSearchKeyword('');
                         }
                     }}
                     value={searchKeyword}

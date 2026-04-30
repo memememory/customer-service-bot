@@ -2,14 +2,14 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useRouter, useParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { Table, Input, Button, Select, Modal, Message, DatePicker } from '@arco-design/web-react';
 import type { ColumnProps } from '@arco-design/web-react/es/Table';
-import StatCards from '../../../components/StatCards';
-import CallStatusTag from '../../../components/CallStatusTag';
-import TaskStatusTag from '../../../components/TaskStatusTag';
-import ColumnSettings from '../../../components/ColumnSettings';
-import RemarkModal from '../../../components/RemarkModal';
+import StatCards from '../../components/StatCards';
+import CallStatusTag from '../../components/CallStatusTag';
+import TaskStatusTag from '../../components/TaskStatusTag';
+import ColumnSettings from '../../components/ColumnSettings';
+import RemarkModal from '../../components/RemarkModal';
 import { useCallCenterStore } from '@/stores/callCenter';
 import {
     getCallTaskDetail,
@@ -39,8 +39,8 @@ const allColumnKeys = [
 const CallRecordsPage = () => {
     const { t } = useTranslation();
     const router = useRouter();
-    const params = useParams();
-    const taskId = params.taskId as string;
+    const searchParams = useSearchParams();
+    const taskId = searchParams.get('taskId') || '';
 
     const {
         recordList,

@@ -79,7 +79,7 @@ export const useAudioPlayer = (options: PCMPlayerOptions = {}, socketHub: Mutabl
 
     // 格式化PCM数据
     const getFormatedValue = useCallback((state: PCMPlayerState, data: ArrayBufferView): Float32Array => {
-        const typedData = new state.typedArray(data.buffer);
+        const typedData = new state.typedArray(data.buffer as ArrayBuffer);
         const float32 = new Float32Array(typedData.length);
 
         for (let i = 0; i < typedData.length; i++) {

@@ -127,7 +127,7 @@ const StepBasicInfo = ({
             >
                 <Radio.Group>
                     <Radio value="outbound">{t('callCenter.form.outbound')}</Radio>
-                    <Radio value="inbound">{t('callCenter.form.inbound')}</Radio>
+                    {/* <Radio value="inbound">{t('callCenter.form.inbound')}</Radio> */}
                 </Radio.Group>
             </FormItem>
 

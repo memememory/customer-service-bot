@@ -95,8 +95,8 @@ const TaskListPage = () => {
     const renderActions = (record: CallTaskInfo) => {
         const commonBtns = (
             <>
-                <Button type="text" size="small" onClick={() => router.push(`/call-center/task/${record.id}/records`)}>{t('callCenter.task.callList')}</Button>
-                <Button type="text" size="small" onClick={() => router.push(`/call-center/task/${record.id}/cruise`)}>{t('callCenter.task.humanCruise')}</Button>
+                <Button type="text" size="small" onClick={() => router.push(`/call-center/task/records?taskId=${record.id}`)}>{t('callCenter.task.callList')}</Button>
+                <Button type="text" size="small" onClick={() => router.push(`/call-center/task/cruise?taskId=${record.id}`)}>{t('callCenter.task.humanCruise')}</Button>
             </>
         );
         switch (record.status) {

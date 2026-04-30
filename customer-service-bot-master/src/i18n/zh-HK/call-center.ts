@@ -4,7 +4,7 @@ const translation = {
         task: '任務列表',
     },
     menu: {
-        callCenter: '呼叫',
+        callCenter: '外呼',
     },
     strategy: {
         title: '策略列表',
@@ -138,7 +138,7 @@ const translation = {
         concurrency: '並發數量',
         maxConcurrency: '最大並發數',
         addLine: '添加',
-        masaConfig: '協同機達',
+        masaConfig: '協同觸達',
         implementation: '實施',
         implementationPlaceholder: '請選擇實施',
         customerGroup: '客群',

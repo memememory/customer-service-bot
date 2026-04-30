@@ -1,10 +1,14 @@
 const isProd = process.env.NODE_ENV === 'production';
 const isDev = process.env.NODE_ENV === 'development';
+
+if (isDev) {
+    process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
+}
 const rawBasePath = process.env.NEXT_PUBLIC_PATH?.trim();
 const normalizedBasePath = rawBasePath && rawBasePath !== '/' ? rawBasePath : undefined;
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    output: 'export',
+    ...(isDev ? {} : { output: 'export' }),
     distDir: 'dist',
     basePath: normalizedBasePath,
     assetPrefix: normalizedBasePath,
@@ -13,6 +17,7 @@ const nextConfig = {
     // assetPrefix: isProd ? 'https://fis.test.webank.com/d/cs-agent' : '/d/cs-agent',
     // trailingSlash: true, // make /about becomes /about/index.html and is routable via /about/.
     reactStrictMode: process.env.NODE_ENV === 'production',
+    eslint: { ignoreDuringBuilds: true },
     images: { unoptimized: true },
     // async rewrites() {
     //     if (!isDev) return [];

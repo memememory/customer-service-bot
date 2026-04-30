@@ -137,6 +137,7 @@ const StrategyListPage = () => {
         {
             title: t('callCenter.strategy.columns.createdTime'),
             dataIndex: 'created_time',
+            render: (val: string) => val ? val.replace('T', ' ').replace(/\+.*$/, '') : '-',
         },
         {
             title: t('callCenter.strategy.columns.actions'),

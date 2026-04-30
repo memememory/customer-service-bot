@@ -115,7 +115,7 @@ const TaskListPage = () => {
         { title: t('callCenter.task.columns.name'), dataIndex: 'task_name', render: (_, r) => <span className="text-blue-500 cursor-pointer">{r.task_name}</span> },
         { title: t('callCenter.task.columns.agent'), dataIndex: 'bot_name' },
         { title: t('callCenter.task.columns.creator'), dataIndex: 'created_by_name' },
-        { title: t('callCenter.task.columns.createdTime'), dataIndex: 'created_time' },
+        { title: t('callCenter.task.columns.createdTime'), dataIndex: 'created_time', render: (val: string) => val ? val.replace('T', ' ').replace(/\+.*$/, '') : '-' },
         { title: t('callCenter.task.columns.strategy'), dataIndex: 'call_task_type_label' },
         { title: t('callCenter.task.columns.progress'), dataIndex: 'progress', render: (_, r) => formatTaskProgress(r.success_count, r.total_count) },
         { title: t('callCenter.task.columns.status'), dataIndex: 'status', render: (_, r) => <TaskStatusTag status={r.status} /> },

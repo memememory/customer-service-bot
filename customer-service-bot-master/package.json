@@ -3,7 +3,7 @@
     "version": "0.1.0",
     "private": true,
     "scripts": {
-        "dev": "next dev  --turbo",
+        "dev": "NODE_TLS_REJECT_UNAUTHORIZED=0 next dev --turbo",
         "dev:test": "dotenv -e .env.test -- next dev -p 3001 --turbo",
         "build": "cross-env NODE_ENV=production next build",
         "build:dev": "dotenv -e .env.development -- next build",

@@ -205,6 +205,7 @@ const MultiStepForm = ({ visible, mode, callTaskType, initialData, onClose, onSu
     const [currentStep, setCurrentStep] = useState(0);
     const [submitting, setSubmitting] = useState(false);
     const [detailLoading, setDetailLoading] = useState(false);
+    const [formVersion, setFormVersion] = useState(0);
     const [qualityModels, setQualityModels] = useState<ModelService[]>([]);
     const [summaryModels, setSummaryModels] = useState<ModelService[]>([]);
     const [lineQuotas, setLineQuotas] = useState<LineQuotaInfo[]>([]);
@@ -236,6 +237,7 @@ const MultiStepForm = ({ visible, mode, callTaskType, initialData, onClose, onSu
                 console.log('[MultiStepForm] API详情:', JSON.stringify(detail, null, 2));
                 console.log('[MultiStepForm] 转换后表单值:', JSON.stringify(formValues, null, 2));
                 form.setFieldsValue(formValues);
+                setFormVersion(v => v + 1);
             })
             .catch(() => Message.error(t('callCenter.common.error')))
             .finally(() => setDetailLoading(false));
@@ -294,7 +296,7 @@ const MultiStepForm = ({ visible, mode, callTaskType, initialData, onClose, onSu
                     <StepBasicInfo callTaskType={callTaskType} form={form} qualityModels={qualityModels} summaryModels={summaryModels} lineQuotas={lineQuotas} appList={appList} />
                 </div>
                 <div style={{ display: currentStep === 1 ? 'block' : 'none' }}>
-                    <StepTimeConfig form={form} />
+                    <StepTimeConfig form={form} key={formVersion} />
                 </div>
                 <div className="flex justify-end gap-2 mt-4">
                     {currentStep === 1 && <Button onClick={() => setCurrentStep(0)}>{t('callCenter.form.prevStep')}</Button>}
